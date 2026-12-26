@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Recipio.Client/Recipio.Client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Recipio.Server/Recipio.Server.csproj" />
+</Solution>
