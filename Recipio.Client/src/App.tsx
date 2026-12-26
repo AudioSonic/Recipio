@@ -1,7 +1,7 @@
 ﻿import { Routes, Route, Navigate } from 'react-router-dom';
 import MainLayout from './components/layout/MainLayout';
 
-import Recipes from './pages/Recipes';
+import Recipes from './pages/Recipes.tsx';
 import ShoppingList from './pages/ShoppingList';
 import NewEntry from './pages/NewEntry'
 

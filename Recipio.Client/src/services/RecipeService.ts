@@ -1,8 +1,7 @@
-import type { Recipes } from "../types/Recipes";
+import type { Recipe } from "../types/Recipe";
+import { API_URL } from "../config/api";
 
-const API_URL = "https://localhost:7088/api";
-
-export async function getRecipes(): Promise<Recipes[]>{
+export async function getRecipes(): Promise<Recipe[]>{
     const response = await fetch(`${API_URL}/recipes`);
 
     if(!response.ok){

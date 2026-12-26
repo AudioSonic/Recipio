@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 import RecipeCard from "./RecipeCard";
 import "./Recipes.css"
-import type { Recipes } from "../types/Recipes";
+import type { Recipe } from "../types/Recipe";
 import { getRecipes } from "../services/RecipeService";
 import { useNavigate } from "react-router-dom";
 
 function Recipes(){
-    const [recipes, setRecipes] = useState<Recipes[]>([]);
+    const [recipes, setRecipes] = useState<Recipe[]>([]);
 
     useEffect(() => {
         async function loadRecipes() {
