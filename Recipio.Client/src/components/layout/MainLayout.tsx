@@ -5,11 +5,11 @@ import Header from './Header';
 import BottomNavigation from './BottomNavigation';
 
 
-function MainLayout(){
+function MainLayout({ onLogout }: { onLogout: () => void }){
     return(
         <>
         <div className="app">
-            <Header />
+            <Header onLogout={onLogout} />
 
             <main className="app-content">
                 <Outlet />

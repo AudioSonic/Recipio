@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import type { Ingredient } from "../types/Ingredient";
 import { parseIngredients } from "../assets/utils/ParseIngredients";
-import { API_URL } from "../config/api";
+import { apiFetch } from "../services/ApiClient";
 
 function NewEntry() {
     const navigate = useNavigate();
@@ -34,8 +34,8 @@ function NewEntry() {
     };
 
     try {
-        const response = await fetch(
-            `${API_URL}/Recipes`,
+        const response = await apiFetch(
+            `/Recipes`,
             {
                 method: 'POST',
                 headers: {

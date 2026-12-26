@@ -2,7 +2,7 @@ import "./Header.css"
 import { Link } from 'react-router-dom';
 import Logo from '../../assets/logo.png';
 
-function Header(){
+function Header({ onLogout }: { onLogout: () => void }){
     return(
         <header className="app-header">
             <Link to="/recipes">
@@ -11,7 +11,7 @@ function Header(){
 
             <div className="header-actions">
                 <button>Notifications</button>
-                <button>Profile</button>
+                <button onClick={onLogout}>Abmelden</button>
             </div>
         </header>
     )
