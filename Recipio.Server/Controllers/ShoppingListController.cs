@@ -1,9 +1,11 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
 using Recipio.Server.Data;
 
 [Route("api/[controller]")]
 [ApiController]
+[Authorize]
 public class ShoppingListController : ControllerBase
 {
     private readonly RecipioDbContext _context;

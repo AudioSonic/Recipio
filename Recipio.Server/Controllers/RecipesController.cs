@@ -1,10 +1,12 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
 using Recipio.Server.Data;
 using Recipio.Server.DTOs;
 
 [Route("api/[controller]")]
 [ApiController]
+[Authorize]
 public class RecipesController : ControllerBase
 {
     private readonly RecipioDbContext _context;
